@@ -1,0 +1,15 @@
+../Drivers/Src/stm32f072xx_usart_driver.c:27:6:USART_PeriClockControl	16	static
+../Drivers/Src/stm32f072xx_usart_driver.c:102:6:USART_Init	24	static
+../Drivers/Src/stm32f072xx_usart_driver.c:222:6:USART_DeInit	16	static
+../Drivers/Src/stm32f072xx_usart_driver.c:266:6:USART_SendData	32	static
+../Drivers/Src/stm32f072xx_usart_driver.c:315:7:USART_ReceiveData	32	static
+../Drivers/Src/stm32f072xx_usart_driver.c:365:9:USART_SendDataIT	32	static
+../Drivers/Src/stm32f072xx_usart_driver.c:396:9:USART_ReceiveDataIT	32	static
+../Drivers/Src/stm32f072xx_usart_driver.c:426:6:USART_IRQInterruptConfig	16	static
+../Drivers/Src/stm32f072xx_usart_driver.c:475:6:USART_IRQPriorityConfig	32	static
+../Drivers/Src/stm32f072xx_usart_driver.c:506:6:USART_IRQHandling	32	static
+../Drivers/Src/stm32f072xx_usart_driver.c:623:9:USART_GetFlagStatus	16	static
+../Drivers/Src/stm32f072xx_usart_driver.c:647:6:USART_ClearFlag	16	static
+../Drivers/Src/stm32f072xx_usart_driver.c:667:6:USART_PeripheralControl	16	static
+../Drivers/Src/stm32f072xx_usart_driver.c:693:6:USART_SetBaudRate	40	static
+../Drivers/Src/stm32f072xx_usart_driver.c:748:13:USART_ApplicationEventCallback	16	static
